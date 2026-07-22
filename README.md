@@ -40,8 +40,6 @@ I'm always learning, always shipping, and always open to collaborating on intere
 
 <p align="left">
 <img src="https://github-readme-stats.vercel.app/api?username=abdulehman12&theme=radical&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abdulehman12&theme=radical&hide_border=false" alt="GitHub Streak" height="165"/>
-</p>
 
 
 
